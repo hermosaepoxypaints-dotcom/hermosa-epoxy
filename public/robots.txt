@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hermosaepoxy.co.ke/sitemap.xml
